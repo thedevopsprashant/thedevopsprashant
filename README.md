@@ -86,6 +86,19 @@
 </p>
 
 ---
+📊 GitHub Stats
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=thedevopsprashant&show_icons=true&theme=tokyonight&hide_border=true" /> </p>
+
+🔥 Streak Stats
+<p align="center"> <img src="https://streak-stats.demolab.com?user=thedevopsprashant&theme=tokyonight&hide_border=true" /> </p>
+
+🐍 Contribution Snake
+<p align="center"> <img src="https://raw.githubusercontent.com/thedevopsprashant/thedevopsprashant/output/github-contribution-grid-snake.svg" /> </p>
+
+💡 DevOps Philosophy
+Automate Everything.
+Monitor Everything.
+Scale Fearlessly.
 
 ## 🔄 DevOps Lifecycle I Work With
 
