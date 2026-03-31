@@ -1,16 +1,39 @@
 ## Hi there 👋
+# Hi 👋, I'm Prashant
 
-<!--
-**thedevopsprashant/thedevopsprashant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 DevOps Engineer | Cloud | Automation | CI/CD  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Tech Stack
+
+- ☁️ AWS | Azure | GCP  
+- 🐳 Docker | Kubernetes  
+- ⚙️ Jenkins | GitHub Actions  
+- 🛠 Terraform | Ansible  
+- 📦 Linux | Bash | Python  
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=thedevopsprashant&show_icons=true&theme=tokyonight)
+
+---
+
+## 🔥 Streak Stats
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=thedevopsprashant&theme=tokyonight)
+
+---
+
+## 🌐 Connect with me
+
+- LinkedIn: https://linkedin.com/in/your-profile  
+- Twitter: https://twitter.com/your-handle  
+
+---
+
+## ⚡ Fun fact
+
+I automate everything… even my coffee ☕😄
